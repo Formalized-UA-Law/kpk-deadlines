@@ -1,0 +1,6908 @@
+{
+  "corpusCommit": "736055ecb1cecf8a1a739a04ae59545ebcbd44fd",
+  "skeletonCommit": "5e4ee771264b0e8c4acf450f485b7f266fd13a65",
+  "nreg": "4651-17",
+  "editionDate": "2026-11-28",
+  "sourceSha256": "57ebc2bf4eb4af591b18612825d00194a4d30ff0c138f4e7da9ddad6556fa470",
+  "textSha256": "ae126248a08c6a59abb78fbf47976a5db59d57ce545f159e6f5dd7fb10386853",
+  "articleCount": 679,
+  "deadlines": [
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 669,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "сімдесяти двох",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "34",
+      "key": [
+        34
+      ],
+      "code": 340000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 1185,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "34",
+      "key": [
+        34
+      ],
+      "code": 340000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 1188,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "34",
+      "key": [
+        34
+      ],
+      "code": 340000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 1194,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "40",
+      "key": [
+        40
+      ],
+      "code": 400000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 1640,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "46",
+      "key": [
+        46
+      ],
+      "code": 460000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 1967,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "24"
+    },
+    {
+      "article": "53",
+      "key": [
+        53
+      ],
+      "code": 530000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 2108,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти чотирьох",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти чотирьох"
+    },
+    {
+      "article": "60",
+      "key": [
+        60
+      ],
+      "code": 600000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 2357,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "83",
+      "key": [
+        83
+      ],
+      "code": 830000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 3260,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти чотирьох"
+    },
+    {
+      "article": "83",
+      "key": [
+        83
+      ],
+      "code": 830000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 3260,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "100",
+      "key": [
+        100
+      ],
+      "code": 1000000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 3737,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "114",
+      "key": [
+        114
+      ],
+      "code": 1140000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 4286,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "fullDay",
+      "dayKind": "plain",
+      "low": {
+        "num": 15,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "15"
+    },
+    {
+      "article": "117",
+      "key": [
+        117
+      ],
+      "code": 1170000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4334,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 60,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "60"
+    },
+    {
+      "article": "135",
+      "key": [
+        135
+      ],
+      "code": 1350000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 1,
+      "line": 4781,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "146",
+      "key": [
+        146
+      ],
+      "code": 1460000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5036,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "146",
+      "key": [
+        146
+      ],
+      "code": 1460000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 5045,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "150",
+      "key": [
+        150
+      ],
+      "code": 1500000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5108,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "151",
+      "key": [
+        151
+      ],
+      "code": 1510000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5147,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "152",
+      "key": [
+        152
+      ],
+      "code": 1520000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 5192,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "дня наступного за днем"
+    },
+    {
+      "article": "156",
+      "key": [
+        156
+      ],
+      "code": 1560000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5300,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "157",
+      "key": [
+        157
+      ],
+      "code": 1570000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 5342,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "дня наступного за днем"
+    },
+    {
+      "article": "169",
+      "key": [
+        169
+      ],
+      "code": 1690000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 5714,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "170",
+      "key": [
+        170
+      ],
+      "code": 1700000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 1,
+      "line": 5804,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "48"
+    },
+    {
+      "article": "170",
+      "key": [
+        170
+      ],
+      "code": 1700000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 2,
+      "line": 5804,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 5885,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 2,
+      "line": 5888,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "48",
+      "high": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "48"
+    },
+    {
+      "article": "172",
+      "key": [
+        172
+      ],
+      "code": 1720000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5897,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "173",
+      "key": [
+        173
+      ],
+      "code": 1730000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 6032,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "173",
+      "key": [
+        173
+      ],
+      "code": 1730000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 2,
+      "line": 6050,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "174",
+      "key": [
+        174
+      ],
+      "code": 1740000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 6086,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "182",
+      "key": [
+        182
+      ],
+      "code": 1820000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 6371,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "184",
+      "key": [
+        184
+      ],
+      "code": 1840000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 6503,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "186",
+      "key": [
+        186
+      ],
+      "code": 1860000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6533,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "191",
+      "key": [
+        191
+      ],
+      "code": 1910000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6662,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 36,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти шести"
+    },
+    {
+      "article": "193",
+      "key": [
+        193
+      ],
+      "code": 1930000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 6743,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сорок вісім"
+    },
+    {
+      "article": "199",
+      "key": [
+        199
+      ],
+      "code": 1990000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6950,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "199",
+      "key": [
+        199
+      ],
+      "code": 1990000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 2,
+      "line": 6974,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "200",
+      "key": [
+        200
+      ],
+      "code": 2000000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 6995,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "201",
+      "key": [
+        201
+      ],
+      "code": 2010000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 7022,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "201",
+      "key": [
+        201
+      ],
+      "code": 2010000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 7037,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "201-1",
+      "key": [
+        201,
+        1
+      ],
+      "code": 2010100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7052,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "206-1",
+      "key": [
+        206,
+        1
+      ],
+      "code": 2060100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7184,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "206-1",
+      "key": [
+        206,
+        1
+      ],
+      "code": 2060100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 7196,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "211",
+      "key": [
+        211
+      ],
+      "code": 2110000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 7316,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 60,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шістдесяти"
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7385,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "24",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7415,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 2,
+      "line": 7415,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "24",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 3,
+      "line": 7487,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 8,
+      "index": 4,
+      "line": 7493,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 5,
+      "line": 7499,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "24",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "218",
+      "key": [
+        218
+      ],
+      "code": 2180000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 7727,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "218",
+      "key": [
+        218
+      ],
+      "code": 2180000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 7730,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "218",
+      "key": [
+        218
+      ],
+      "code": 2180000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 3,
+      "line": 7733,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "219",
+      "key": [
+        219
+      ],
+      "code": 2190000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7793,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "сімдесяти двох",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "219",
+      "key": [
+        219
+      ],
+      "code": 2190000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 7796,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "fullDay",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти",
+      "high": {
+        "num": 20,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти"
+    },
+    {
+      "article": "220",
+      "key": [
+        220
+      ],
+      "code": 2200000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7868,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "236",
+      "key": [
+        236
+      ],
+      "code": 2360000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 8354,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "244",
+      "key": [
+        244
+      ],
+      "code": 2440000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 8606,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "248",
+      "key": [
+        248
+      ],
+      "code": 2480000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8762,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 6,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "шести",
+      "high": {
+        "num": 6,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шести"
+    },
+    {
+      "article": "252",
+      "key": [
+        252
+      ],
+      "code": 2520000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 8906,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцять чотири"
+    },
+    {
+      "article": "278",
+      "key": [
+        278
+      ],
+      "code": 2780000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 9443,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти чотирьох"
+    },
+    {
+      "article": "284",
+      "key": [
+        284
+      ],
+      "code": 2840000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 9785,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти",
+      "high": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти"
+    },
+    {
+      "article": "284",
+      "key": [
+        284
+      ],
+      "code": 2840000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 2,
+      "line": 9785,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "288",
+      "key": [
+        288
+      ],
+      "code": 2880000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 9938,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "72"
+    },
+    {
+      "article": "290",
+      "key": [
+        290
+      ],
+      "code": 2900000,
+      "headingOrdinal": 1,
+      "part": 10,
+      "index": 1,
+      "line": 10010,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "294",
+      "key": [
+        294
+      ],
+      "code": 2940000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 10172,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "295",
+      "key": [
+        295
+      ],
+      "code": 2950000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 10214,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "295",
+      "key": [
+        295
+      ],
+      "code": 2950000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 10220,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "295",
+      "key": [
+        295
+      ],
+      "code": 2950000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 3,
+      "line": 10238,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "295-1",
+      "key": [
+        295,
+        1
+      ],
+      "code": 2950100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 10301,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "295-1",
+      "key": [
+        295,
+        1
+      ],
+      "code": 2950100,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 2,
+      "line": 10313,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "297-3",
+      "key": [
+        297,
+        3
+      ],
+      "code": 2970300,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10431,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "297-4",
+      "key": [
+        297,
+        4
+      ],
+      "code": 2970400,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 10479,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "298-2",
+      "key": [
+        298,
+        2
+      ],
+      "code": 2980200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 10560,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "298-2",
+      "key": [
+        298,
+        2
+      ],
+      "code": 2980200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10563,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "298-4",
+      "key": [
+        298,
+        4
+      ],
+      "code": 2980400,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 10629,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "сорока восьми",
+      "high": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сорока восьми"
+    },
+    {
+      "article": "298-5",
+      "key": [
+        298,
+        5
+      ],
+      "code": 2980500,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 10644,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "301",
+      "key": [
+        301
+      ],
+      "code": 3010000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10680,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "301",
+      "key": [
+        301
+      ],
+      "code": 3010000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10683,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "301",
+      "key": [
+        301
+      ],
+      "code": 3010000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 3,
+      "line": 10683,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти чотирьох",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти чотирьох"
+    },
+    {
+      "article": "304",
+      "key": [
+        304
+      ],
+      "code": 3040000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10827,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "306",
+      "key": [
+        306
+      ],
+      "code": 3060000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 10896,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "306",
+      "key": [
+        306
+      ],
+      "code": 3060000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10896,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "308",
+      "key": [
+        308
+      ],
+      "code": 3080000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 10953,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "312",
+      "key": [
+        312
+      ],
+      "code": 3120000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11088,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "313",
+      "key": [
+        313
+      ],
+      "code": 3130000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11106,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "314",
+      "key": [
+        314
+      ],
+      "code": 3140000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11145,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "316",
+      "key": [
+        316
+      ],
+      "code": 3160000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 11301,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "324",
+      "key": [
+        324
+      ],
+      "code": 3240000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 11484,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "324",
+      "key": [
+        324
+      ],
+      "code": 3240000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 11484,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "336",
+      "key": [
+        336
+      ],
+      "code": 3360000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 11745,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "336",
+      "key": [
+        336
+      ],
+      "code": 3360000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 11745,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "sameTerm": true,
+      "antecedent": {
+        "kind": "minimum",
+        "span": "day",
+        "dayKind": "plain",
+        "low": {
+          "num": 5,
+          "den": 1
+        }
+      },
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "338",
+      "key": [
+        338
+      ],
+      "code": 3380000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 11850,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 7,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "сім"
+    },
+    {
+      "article": "339",
+      "key": [
+        339
+      ],
+      "code": 3390000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 11871,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 14,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "чотирнадцять"
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 12807,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "fullDay",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 2,
+      "line": 12831,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 8,
+      "index": 3,
+      "line": 12843,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 4,
+      "line": 12846,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "380",
+      "key": [
+        380
+      ],
+      "code": 3800000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 12897,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "380",
+      "key": [
+        380
+      ],
+      "code": 3800000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 12900,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "382",
+      "key": [
+        382
+      ],
+      "code": 3820000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 12954,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "дня наступного за днем"
+    },
+    {
+      "article": "385",
+      "key": [
+        385
+      ],
+      "code": 3850000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 13005,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "395",
+      "key": [
+        395
+      ],
+      "code": 3950000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 13290,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "тридцяти",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "395",
+      "key": [
+        395
+      ],
+      "code": 3950000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 13293,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "395",
+      "key": [
+        395
+      ],
+      "code": 3950000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 3,
+      "line": 13299,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 7,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "семи",
+      "high": {
+        "num": 7,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "семи"
+    },
+    {
+      "article": "395",
+      "key": [
+        395
+      ],
+      "code": 3950000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 4,
+      "line": 13302,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "397",
+      "key": [
+        397
+      ],
+      "code": 3970000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 13359,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "397",
+      "key": [
+        397
+      ],
+      "code": 3970000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 13362,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "398",
+      "key": [
+        398
+      ],
+      "code": 3980000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 13368,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "398",
+      "key": [
+        398
+      ],
+      "code": 3980000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 2,
+      "line": 13368,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "399",
+      "key": [
+        399
+      ],
+      "code": 3990000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 13377,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "401",
+      "key": [
+        401
+      ],
+      "code": 4010000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 13428,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "406",
+      "key": [
+        406
+      ],
+      "code": 4060000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 13554,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "422",
+      "key": [
+        422
+      ],
+      "code": 4220000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 13926,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "422-1",
+      "key": [
+        422,
+        1
+      ],
+      "code": 4220100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 13932,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "422-1",
+      "key": [
+        422,
+        1
+      ],
+      "code": 4220100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 13944,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "422-1",
+      "key": [
+        422,
+        1
+      ],
+      "code": 4220100,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 3,
+      "line": 13953,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "428",
+      "key": [
+        428
+      ],
+      "code": 4280000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 14091,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "429",
+      "key": [
+        429
+      ],
+      "code": 4290000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 14127,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "430",
+      "key": [
+        430
+      ],
+      "code": 4300000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 14151,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "435",
+      "key": [
+        435
+      ],
+      "code": 4350000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 14313,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "461",
+      "key": [
+        461
+      ],
+      "code": 4610000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 14622,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "тридцяти",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "461",
+      "key": [
+        461
+      ],
+      "code": 4610000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 2,
+      "line": 14625,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "461",
+      "key": [
+        461
+      ],
+      "code": 4610000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 3,
+      "line": 14628,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "тридцяти",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "461",
+      "key": [
+        461
+      ],
+      "code": 4610000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 4,
+      "line": 14628,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "тридцяти",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "464",
+      "key": [
+        464
+      ],
+      "code": 4640000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 14733,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "480-1",
+      "key": [
+        480,
+        1
+      ],
+      "code": 4800100,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 15321,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "482-2",
+      "key": [
+        482,
+        2
+      ],
+      "code": 4820200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 15429,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "482-2",
+      "key": [
+        482,
+        2
+      ],
+      "code": 4820200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 15432,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "483-3",
+      "key": [
+        483,
+        3
+      ],
+      "code": 4830300,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 15513,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "483-4",
+      "key": [
+        483,
+        4
+      ],
+      "code": 4830400,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 15588,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "483-4",
+      "key": [
+        483,
+        4
+      ],
+      "code": 4830400,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 2,
+      "line": 15594,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "483-4",
+      "key": [
+        483,
+        4
+      ],
+      "code": 4830400,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 3,
+      "line": 15603,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "483-7",
+      "key": [
+        483,
+        7
+      ],
+      "code": 4830700,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 15681,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "483-8",
+      "key": [
+        483,
+        8
+      ],
+      "code": 4830800,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 15744,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "дня наступного за днем"
+    },
+    {
+      "article": "483-9",
+      "key": [
+        483,
+        9
+      ],
+      "code": 4830900,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 15759,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "483-13",
+      "key": [
+        483,
+        13
+      ],
+      "code": 4831300,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 15843,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "483-16",
+      "key": [
+        483,
+        16
+      ],
+      "code": 4831600,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 16032,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "тридцяти",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "499",
+      "key": [
+        499
+      ],
+      "code": 4990000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 16407,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "499",
+      "key": [
+        499
+      ],
+      "code": 4990000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 16413,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "521",
+      "key": [
+        521
+      ],
+      "code": 5210000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 16803,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "наступного робочого дня"
+    },
+    {
+      "article": "522",
+      "key": [
+        522
+      ],
+      "code": 5220000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 16809,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сорок вісім"
+    },
+    {
+      "article": "533-1",
+      "key": [
+        533,
+        1
+      ],
+      "code": 5330100,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 16938,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "535",
+      "key": [
+        535
+      ],
+      "code": 5350000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 16968,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "535",
+      "key": [
+        535
+      ],
+      "code": 5350000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 2,
+      "line": 17004,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "539",
+      "key": [
+        539
+      ],
+      "code": 5390000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 17178,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "539",
+      "key": [
+        539
+      ],
+      "code": 5390000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 17190,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "24",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "539",
+      "key": [
+        539
+      ],
+      "code": 5390000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 3,
+      "line": 17196,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "548",
+      "key": [
+        548
+      ],
+      "code": 5480000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 17379,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "551",
+      "key": [
+        551
+      ],
+      "code": 5510000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 17418,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "551",
+      "key": [
+        551
+      ],
+      "code": 5510000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 17421,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "560",
+      "key": [
+        560
+      ],
+      "code": 5600000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 17610,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "calendar",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "calendar"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "calendar"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "565",
+      "key": [
+        565
+      ],
+      "code": 5650000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 17673,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцять"
+    },
+    {
+      "article": "566",
+      "key": [
+        566
+      ],
+      "code": 5660000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 17688,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "fullDay",
+      "dayKind": "plain",
+      "high": {
+        "num": 60,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шістдесяти"
+    },
+    {
+      "article": "566",
+      "key": [
+        566
+      ],
+      "code": 5660000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 17694,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "fullDay",
+      "dayKind": "plain",
+      "low": {
+        "num": 15,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ятнадцяти",
+      "high": {
+        "num": 15,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'ятнадцяти"
+    },
+    {
+      "article": "575",
+      "key": [
+        575
+      ],
+      "code": 5750000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 17922,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "579",
+      "key": [
+        579
+      ],
+      "code": 5790000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 17979,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцять"
+    },
+    {
+      "article": "582",
+      "key": [
+        582
+      ],
+      "code": 5820000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 18084,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "шістдесяти",
+      "high": {
+        "num": 60,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шістдесяти"
+    },
+    {
+      "article": "582",
+      "key": [
+        582
+      ],
+      "code": 5820000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 18084,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "582",
+      "key": [
+        582
+      ],
+      "code": 5820000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 3,
+      "line": 18099,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "шістдесяти",
+      "high": {
+        "num": 60,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шістдесяти"
+    },
+    {
+      "article": "583",
+      "key": [
+        583
+      ],
+      "code": 5830000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 18141,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "587",
+      "key": [
+        587
+      ],
+      "code": 5870000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 18348,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 60,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "шістдесяти",
+      "high": {
+        "num": 60,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шістдесяти"
+    },
+    {
+      "article": "588",
+      "key": [
+        588
+      ],
+      "code": 5880000,
+      "headingOrdinal": 1,
+      "part": 8,
+      "index": 1,
+      "line": 18402,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "588",
+      "key": [
+        588
+      ],
+      "code": 5880000,
+      "headingOrdinal": 1,
+      "part": 10,
+      "index": 2,
+      "line": 18420,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти",
+      "high": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти"
+    },
+    {
+      "article": "588",
+      "key": [
+        588
+      ],
+      "code": 5880000,
+      "headingOrdinal": 1,
+      "part": 11,
+      "index": 3,
+      "line": 18423,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "low": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "lowPhrase": "десяти",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "десяти"
+    },
+    {
+      "article": "591",
+      "key": [
+        591
+      ],
+      "code": 5910000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 18510,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "593",
+      "key": [
+        593
+      ],
+      "code": 5930000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 18564,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 15,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ятнадцяти",
+      "high": {
+        "num": 15,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "п'ятнадцяти"
+    },
+    {
+      "article": "595",
+      "key": [
+        595
+      ],
+      "code": 5950000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 18591,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти",
+      "high": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти"
+    },
+    {
+      "article": "597",
+      "key": [
+        597
+      ],
+      "code": 5970000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 18639,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "fullDay",
+      "dayKind": "plain",
+      "high": {
+        "num": 40,
+        "den": 1,
+        "span": "fullDay",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сорок"
+    },
+    {
+      "article": "599",
+      "key": [
+        599
+      ],
+      "code": 5990000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 18672,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двадцяти",
+      "high": {
+        "num": 20,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двадцяти"
+    },
+    {
+      "article": "602",
+      "key": [
+        602
+      ],
+      "code": 6020000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 18744,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "тридцяти",
+      "high": {
+        "num": 30,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "тридцяти"
+    },
+    {
+      "article": "615",
+      "key": [
+        615
+      ],
+      "code": 6150000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19041,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "615",
+      "key": [
+        615
+      ],
+      "code": 6150000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 2,
+      "line": 19065,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 15,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "15"
+    },
+    {
+      "article": "615",
+      "key": [
+        615
+      ],
+      "code": 6150000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 19107,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 10,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "10"
+    },
+    {
+      "article": "616",
+      "key": [
+        616
+      ],
+      "code": 6160000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 19293,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 48,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "48"
+    },
+    {
+      "article": "616",
+      "key": [
+        616
+      ],
+      "code": 6160000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 19299,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "616",
+      "key": [
+        616
+      ],
+      "code": 6160000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 19299,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 24,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "24"
+    },
+    {
+      "article": "621",
+      "key": [
+        621
+      ],
+      "code": 6210000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 19488,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "629",
+      "key": [
+        629
+      ],
+      "code": 6290000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 19698,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "high": {
+        "num": 72,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "сімдесяти двох"
+    },
+    {
+      "article": "630",
+      "key": [
+        630
+      ],
+      "code": 6300000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 19758,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "working",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "lowPhrase": "п'яти",
+      "high": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "working"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "631",
+      "key": [
+        631
+      ],
+      "code": 6310000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 1,
+      "line": 19812,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "low": {
+        "num": 5,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "п'ять"
+    },
+    {
+      "article": "632",
+      "key": [
+        632
+      ],
+      "code": 6320000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 19884,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "day",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "day",
+        "dayKind": "plain"
+      },
+      "highPhrase": "наступного дня"
+    },
+    {
+      "article": "634",
+      "key": [
+        634
+      ],
+      "code": 6340000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 19914,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "hour",
+      "dayKind": "plain",
+      "low": {
+        "num": 96,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "дев'яносто шести",
+      "high": {
+        "num": 96,
+        "den": 1,
+        "span": "hour",
+        "dayKind": "plain"
+      },
+      "highPhrase": "дев'яносто шести"
+    }
+  ],
+  "longer": [
+    {
+      "article": "35",
+      "key": [
+        35
+      ],
+      "code": 350000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 1289,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "year",
+      "dayKind": "plain",
+      "low": {
+        "num": 1,
+        "den": 1,
+        "span": "year",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "один",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "year",
+        "dayKind": "plain"
+      },
+      "highPhrase": "один"
+    },
+    {
+      "article": "148",
+      "key": [
+        148
+      ],
+      "code": 1480000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 5090,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "154",
+      "key": [
+        154
+      ],
+      "code": 1540000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 5222,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "170",
+      "key": [
+        170
+      ],
+      "code": 1700000,
+      "headingOrdinal": 1,
+      "part": 13,
+      "index": 1,
+      "line": 5828,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "high": {
+        "num": 18,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "вісімнадцяти"
+    },
+    {
+      "article": "194",
+      "key": [
+        194
+      ],
+      "code": 1940000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 6827,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "219",
+      "key": [
+        219
+      ],
+      "code": 2190000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7799,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 1,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "одного",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "одного"
+    },
+    {
+      "article": "219",
+      "key": [
+        219
+      ],
+      "code": 2190000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 7802,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двох",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "253",
+      "key": [
+        253
+      ],
+      "code": 2530000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 8918,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 12,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "дванадцяти",
+      "high": {
+        "num": 12,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "дванадцяти"
+    },
+    {
+      "article": "298-3",
+      "key": [
+        298,
+        3
+      ],
+      "code": 2980300,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 10617,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "три"
+    },
+    {
+      "article": "426",
+      "key": [
+        426
+      ],
+      "code": 4260000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 14043,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "426",
+      "key": [
+        426
+      ],
+      "code": 4260000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 14043,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "sameTerm": true,
+      "antecedent": {
+        "kind": "fixed",
+        "span": "month",
+        "dayKind": "plain",
+        "low": {
+          "num": 3,
+          "den": 1
+        },
+        "high": {
+          "num": 3,
+          "den": 1
+        }
+      },
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "461",
+      "key": [
+        461
+      ],
+      "code": 4610000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 14607,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "трьох",
+      "high": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "466",
+      "key": [
+        466
+      ],
+      "code": 4660000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 14766,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "двох",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "483-4",
+      "key": [
+        483,
+        4
+      ],
+      "code": 4830400,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 15528,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 6,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "шести",
+      "high": {
+        "num": 6,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "шести"
+    },
+    {
+      "article": "509",
+      "key": [
+        509
+      ],
+      "code": 5090000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 16599,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "high": {
+        "num": 2,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "536",
+      "key": [
+        536
+      ],
+      "code": 5360000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 17028,
+      "kind": "maximum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "year",
+      "dayKind": "plain",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "year",
+        "dayKind": "plain"
+      },
+      "highPhrase": "одного"
+    },
+    {
+      "article": "539",
+      "key": [
+        539
+      ],
+      "code": 5390000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 17229,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 6,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "шість"
+    },
+    {
+      "article": "539",
+      "key": [
+        539
+      ],
+      "code": 5390000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 2,
+      "line": 17232,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "603",
+      "key": [
+        603
+      ],
+      "code": 6030000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 18768,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 1,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "одного",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "одного"
+    },
+    {
+      "article": "606",
+      "key": [
+        606
+      ],
+      "code": 6060000,
+      "headingOrdinal": 1,
+      "part": 8,
+      "index": 1,
+      "line": 18864,
+      "kind": "minimum",
+      "role": "deadline",
+      "excluded": false,
+      "span": "year",
+      "dayKind": "plain",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "span": "year",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "три"
+    },
+    {
+      "article": "610",
+      "key": [
+        610
+      ],
+      "code": 6100000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 18927,
+      "kind": "fixed",
+      "role": "deadline",
+      "excluded": false,
+      "span": "month",
+      "dayKind": "plain",
+      "low": {
+        "num": 1,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "lowPhrase": "одного",
+      "high": {
+        "num": 1,
+        "den": 1,
+        "span": "month",
+        "dayKind": "plain"
+      },
+      "highPhrase": "одного"
+    }
+  ],
+  "unspecified": [
+    {
+      "article": "7",
+      "key": [
+        7
+      ],
+      "code": 70000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 591,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 669,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 669,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 672,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 4,
+      "line": 672,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 5,
+      "line": 672,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "12",
+      "key": [
+        12
+      ],
+      "code": 120000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 6,
+      "line": 678,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "18",
+      "key": [
+        18
+      ],
+      "code": 180000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 750,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "21",
+      "key": [
+        21
+      ],
+      "code": 210000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 786,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "28",
+      "key": [
+        28
+      ],
+      "code": 280000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 915,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "28",
+      "key": [
+        28
+      ],
+      "code": 280000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 2,
+      "line": 915,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "28",
+      "key": [
+        28
+      ],
+      "code": 280000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 3,
+      "line": 915,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "28",
+      "key": [
+        28
+      ],
+      "code": 280000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 4,
+      "line": 918,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "28",
+      "key": [
+        28
+      ],
+      "code": 280000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 5,
+      "line": 921,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "28",
+      "key": [
+        28
+      ],
+      "code": 280000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 6,
+      "line": 939,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "49",
+      "key": [
+        49
+      ],
+      "code": 490000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 2036,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "114",
+      "key": [
+        114
+      ],
+      "code": 1140000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4274,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "142",
+      "key": [
+        142
+      ],
+      "code": 1420000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 4961,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "142",
+      "key": [
+        142
+      ],
+      "code": 1420000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 4967,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "146",
+      "key": [
+        146
+      ],
+      "code": 1460000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 5042,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "149",
+      "key": [
+        149
+      ],
+      "code": 1490000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 5099,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "168",
+      "key": [
+        168
+      ],
+      "code": 1680000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 5672,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "169",
+      "key": [
+        169
+      ],
+      "code": 1690000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 5714,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "169",
+      "key": [
+        169
+      ],
+      "code": 1690000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 5720,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "170",
+      "key": [
+        170
+      ],
+      "code": 1700000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 1,
+      "line": 5810,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 5885,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 2,
+      "line": 5888,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "173",
+      "key": [
+        173
+      ],
+      "code": 1730000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 6035,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "175",
+      "key": [
+        175
+      ],
+      "code": 1750000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6104,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "181",
+      "key": [
+        181
+      ],
+      "code": 1810000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 6314,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "189",
+      "key": [
+        189
+      ],
+      "code": 1890000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 6575,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "191",
+      "key": [
+        191
+      ],
+      "code": 1910000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 6674,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "191",
+      "key": [
+        191
+      ],
+      "code": 1910000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 2,
+      "line": 6677,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "191",
+      "key": [
+        191
+      ],
+      "code": 1910000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 3,
+      "line": 6680,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "191",
+      "key": [
+        191
+      ],
+      "code": 1910000,
+      "headingOrdinal": 1,
+      "part": 9,
+      "index": 4,
+      "line": 6686,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "196",
+      "key": [
+        196
+      ],
+      "code": 1960000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 6908,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7067,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 7070,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 7076,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 4,
+      "line": 7079,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 5,
+      "line": 7085,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 6,
+      "line": 7091,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "202",
+      "key": [
+        202
+      ],
+      "code": 2020000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 7,
+      "line": 7094,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "206",
+      "key": [
+        206
+      ],
+      "code": 2060000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 7130,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "206",
+      "key": [
+        206
+      ],
+      "code": 2060000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 7136,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "207",
+      "key": [
+        207
+      ],
+      "code": 2070000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7232,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "207",
+      "key": [
+        207
+      ],
+      "code": 2070000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 7232,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "208",
+      "key": [
+        208
+      ],
+      "code": 2080000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 7268,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "208",
+      "key": [
+        208
+      ],
+      "code": 2080000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 7268,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "208",
+      "key": [
+        208
+      ],
+      "code": 2080000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 3,
+      "line": 7283,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "210",
+      "key": [
+        210
+      ],
+      "code": 2100000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7301,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "212",
+      "key": [
+        212
+      ],
+      "code": 2120000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7343,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "212",
+      "key": [
+        212
+      ],
+      "code": 2120000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 7352,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "212",
+      "key": [
+        212
+      ],
+      "code": 2120000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 7364,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7373,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 7379,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 7382,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 4,
+      "line": 7391,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 5,
+      "line": 7391,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 6,
+      "line": 7400,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 7445,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "214",
+      "key": [
+        214
+      ],
+      "code": 2140000,
+      "headingOrdinal": 1,
+      "part": 8,
+      "index": 2,
+      "line": 7493,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "232",
+      "key": [
+        232
+      ],
+      "code": 2320000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 8183,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "250",
+      "key": [
+        250
+      ],
+      "code": 2500000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 8864,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "269-1",
+      "key": [
+        269,
+        1
+      ],
+      "code": 2690100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 9242,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "283",
+      "key": [
+        283
+      ],
+      "code": 2830000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9560,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "283",
+      "key": [
+        283
+      ],
+      "code": 2830000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9563,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "295",
+      "key": [
+        295
+      ],
+      "code": 2950000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 10229,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "295-1",
+      "key": [
+        295,
+        1
+      ],
+      "code": 2950100,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 10295,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "298-2",
+      "key": [
+        298,
+        2
+      ],
+      "code": 2980200,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 10566,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "298-2",
+      "key": [
+        298,
+        2
+      ],
+      "code": 2980200,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 10566,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "301",
+      "key": [
+        301
+      ],
+      "code": 3010000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10680,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "303",
+      "key": [
+        303
+      ],
+      "code": 3030000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10794,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "308",
+      "key": [
+        308
+      ],
+      "code": 3080000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10947,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "308",
+      "key": [
+        308
+      ],
+      "code": 3080000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 10956,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "318",
+      "key": [
+        318
+      ],
+      "code": 3180000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11325,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "330",
+      "key": [
+        330
+      ],
+      "code": 3300000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11568,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "330",
+      "key": [
+        330
+      ],
+      "code": 3300000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 11577,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "347",
+      "key": [
+        347
+      ],
+      "code": 3470000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 12000,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "349",
+      "key": [
+        349
+      ],
+      "code": 3490000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 12033,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "366",
+      "key": [
+        366
+      ],
+      "code": 3660000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 12351,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 12804,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 2,
+      "line": 12825,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 3,
+      "line": 12837,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "479-1",
+      "key": [
+        479,
+        1
+      ],
+      "code": 4790100,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 15198,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "482",
+      "key": [
+        482
+      ],
+      "code": 4820000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 15378,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "482",
+      "key": [
+        482
+      ],
+      "code": 4820000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 2,
+      "line": 15384,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "482-2",
+      "key": [
+        482,
+        2
+      ],
+      "code": 4820200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 15429,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "482-2",
+      "key": [
+        482,
+        2
+      ],
+      "code": 4820200,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 15432,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "483-2",
+      "key": [
+        483,
+        2
+      ],
+      "code": 4830200,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 15498,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "483-4",
+      "key": [
+        483,
+        4
+      ],
+      "code": 4830400,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 15585,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "483-8",
+      "key": [
+        483,
+        8
+      ],
+      "code": 4830800,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 15747,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "483-10",
+      "key": [
+        483,
+        10
+      ],
+      "code": 4831000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 15771,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "492",
+      "key": [
+        492
+      ],
+      "code": 4920000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 16308,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "508",
+      "key": [
+        508
+      ],
+      "code": 5080000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 16578,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "520",
+      "key": [
+        520
+      ],
+      "code": 5200000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 16785,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "521",
+      "key": [
+        521
+      ],
+      "code": 5210000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 16803,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "534",
+      "key": [
+        534
+      ],
+      "code": 5340000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 16953,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "534",
+      "key": [
+        534
+      ],
+      "code": 5340000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 16956,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "582",
+      "key": [
+        582
+      ],
+      "code": 5820000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 18075,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "582",
+      "key": [
+        582
+      ],
+      "code": 5820000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 18078,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "582",
+      "key": [
+        582
+      ],
+      "code": 5820000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 3,
+      "line": 18096,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "583",
+      "key": [
+        583
+      ],
+      "code": 5830000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 18141,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "583",
+      "key": [
+        583
+      ],
+      "code": 5830000,
+      "headingOrdinal": 1,
+      "part": 11,
+      "index": 2,
+      "line": 18192,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "584",
+      "key": [
+        584
+      ],
+      "code": 5840000,
+      "headingOrdinal": 1,
+      "part": 15,
+      "index": 1,
+      "line": 18279,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "591",
+      "key": [
+        591
+      ],
+      "code": 5910000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 18504,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "606",
+      "key": [
+        606
+      ],
+      "code": 6060000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 18861,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "609",
+      "key": [
+        609
+      ],
+      "code": 6090000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 18909,
+      "kind": "reasonable",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "615",
+      "key": [
+        615
+      ],
+      "code": 6150000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19086,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "616",
+      "key": [
+        616
+      ],
+      "code": 6160000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 19287,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "621",
+      "key": [
+        621
+      ],
+      "code": 6210000,
+      "headingOrdinal": 1,
+      "part": 6,
+      "index": 1,
+      "line": 19491,
+      "kind": "immediate",
+      "role": "deadline",
+      "excluded": false
+    },
+    {
+      "article": "629",
+      "key": [
+        629
+      ],
+      "code": 6290000,
+      "headingOrdinal": 1,
+      "part": 7,
+      "index": 1,
+      "line": 19698,
+      "kind": "shortest",
+      "role": "deadline",
+      "excluded": false
+    }
+  ],
+  "counts": {
+    "range": 0,
+    "fixed": 69,
+    "maximum": 95,
+    "minimum": 19,
+    "longer": 21,
+    "unspecified": 112,
+    "sameTerm": 2
+  }
+}

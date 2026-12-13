@@ -1,0 +1,6 @@
+name = "kpkDeadlines"
+version = "0.1.0"
+defaultTargets = ["KpkDeadlines"]
+
+[[lean_lib]]
+name = "KpkDeadlines"
